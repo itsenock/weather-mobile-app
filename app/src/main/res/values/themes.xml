@@ -1,8 +1,42 @@
+<!-- app/src/main/res/values/themes.xml -->
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <style name="Theme.WeatherApp" parent="Theme.AppCompat.Light.DarkActionBar">
-        <!-- Customize your theme colors -->
-        <item name="colorPrimary">@color/purple_500</item>
-        <item name="colorPrimaryDark">@color/purple_700</item>
-        <item name="colorAccent">@color/teal_200</item>
+    <!-- Renamed theme to match the project name 'WeatherApp' -->
+    <style name="Theme.WeatherApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/sky_blue</item>
+        <item name="colorPrimaryVariant">@color/sky_blue_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Changed secondary color to match sky theme -->
+        <item name="colorSecondary">@color/sky_blue</item>
+        <item name="android:statusBarColor">@color/sky_blue_dark</item>
+        <!-- Optional: Add a surface color if needed -->
+        <item name="colorSurface">@color/background_light</item>
     </style>
+
+    <!-- Custom style for the Get Weather Button -->
+    <style name="Widget.WeatherApp.Button" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/sky_blue</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="cornerRadius">24dp</item> <!-- Rounded corners -->
+        <item name="android:elevation">6dp</item> <!-- Subtle shadow -->
+        <item name="android:letterSpacing">0.05</item> <!-- Slight letter spacing -->
+    </style>
+
+    <!-- Custom style for the City Input EditText -->
+    <style name="Widget.WeatherApp.EditText" parent="Widget.AppCompat.EditText">
+        <item name="android:textColor">@color/text_primary</item> <!-- Assuming you added text_primary to colors.xml -->
+        <item name="android:textColorHint">@color/text_hint</item> <!-- Assuming you added text_hint to colors.xml -->
+        <item name="android:background">@drawable/edittext_bg_styled</item> <!-- Referencing the drawable created earlier -->
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:drawablePadding">12dp</item>
+        <item name="android:drawableLeft">@drawable/ic_location</item> <!-- Assuming you have this drawable -->
+        <item name="android:textSize">16sp</item>
+        <item name="android:imeOptions">actionDone</item> <!-- Show "Done" on keyboard -->
+        <item name="android:inputType">textCapSentences</item>
+    </style>
+
 </resources>
